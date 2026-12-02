@@ -1,1 +1,213 @@
-{}
+{
+    "Week 2": {
+        "Breakfast": {
+            "Monday": {
+                "Main Course": [
+                    "Scrambled Eggs with Cheese",
+                    "Texas French Toast",
+                    "Turkey Sausage Link",
+                    "Tater Tots",
+                    "Bacon"
+                ],
+                "Grill Station": [
+                    "Breakfast Sandwiches"
+                ],
+                "Greens": [
+                    "Breakfast & Waffle Bar"
+                ],
+                "Bakery Station": [
+                    "Assorted Muffins"
+                ]
+            },
+            "Tuesday": {
+                "Main Course": [
+                    "Scrambled Eggs with Cheese",
+                    "Buttermilk Pancakes",
+                    "Turkey Sausage Link",
+                    "Hashbrown Triangle",
+                    "Bacon"
+                ],
+                "Grill Station": [
+                    "Breakfast Sandwiches"
+                ],
+                "Greens": [
+                    "Breakfast & Waffle Bar"
+                ],
+                "Bakery Station": [
+                    "Assorted Muffins"
+                ]
+            },
+            "Wednesday": {
+                "Main Course": [
+                    "Scrambled Eggs with Cheese",
+                    "French Toast Sticks",
+                    "Turkey Sausage Link",
+                    "Fried Breakfast Potato",
+                    "Bacon"
+                ],
+                "Grill Station": [
+                    "Breakfast Sandwiches"
+                ],
+                "Greens": [
+                    "Breakfast & Waffle Bar"
+                ],
+                "Bakery Station": [
+                    "Assorted Muffins"
+                ]
+            },
+            "Thursday": {
+                "Main Course": [
+                    "Strawberry Cream Cheese Casserole",
+                    "Scrambled Eggs",
+                    "Turkey Sausage Link",
+                    "Hashbrowns",
+                    "Bacon"
+                ],
+                "Grill Station": [
+                    "Breakfast Sandwiches"
+                ],
+                "Greens": [
+                    "Breakfast & Waffle Bar"
+                ],
+                "Bakery Station": [
+                    "Assorted Muffins"
+                ]
+            },
+            "Friday": {
+                "Main Course": [
+                    "Scrambled Eggs with Cheese",
+                    "Texas French Toast",
+                    "Turkey Sausage Link",
+                    "Creamy Hashbrowns",
+                    "Bacon"
+                ],
+                "Grill Station": [
+                    "Breakfast Sandwiches"
+                ],
+                "Greens": [
+                    "Breakfast & Waffle Bar"
+                ],
+                "Bakery Station": [
+                    "Assorted Muffins"
+                ]
+            }
+        },
+        "Lunch": {
+            "Monday": {
+                "Main Course": [
+                    "Sesame Chicken",
+                    "Vegan Sesame Chick'n",
+                    "Vegetable Egg Roll",
+                    "White & Brown Rice",
+                    "Mandarin Stir Fry Vegetable Blend"
+                ],
+                "Soups": [
+                    "Beef Barley",
+                    "Garden Vegetable"
+                ],
+                "Bakery": [
+                    "Assorted Cookies and Bars"
+                ],
+                "Other Open Stations": [
+                    "Deli",
+                    "Grill",
+                    "Pasta Bar",
+                    "Pizza Bar",
+                    "Soup/Salad Bar",
+                    "Waffles"
+                ]
+            },
+            "Tuesday": {
+                "Main Course": [
+                    "Sloppy Joes",
+                    "Tator Tots",
+                    "Steamed Green Beans"
+                ],
+                "Soups": [
+                    "Beef & Bean Chili",
+                    "Vegetarian Chili"
+                ],
+                "Bakery": [
+                    "Assorted Cookies and Bars"
+                ],
+                "Other Open Stations": [
+                    "Deli",
+                    "Grill",
+                    "Pasta Bar",
+                    "Pizza Bar",
+                    "Soup/Salad Bar",
+                    "Waffles"
+                ]
+            },
+            "Wednesday": {
+                "Main Course": [
+                    "Chicken Nuggets",
+                    "Vegetarian Chick'n Nuggets",
+                    "Chili Crusted Haddock",
+                    "Wild Rice Blend",
+                    "Vegetable Blend"
+                ],
+                "Soups": [
+                    "Black Bean",
+                    "Chicken Enchilada"
+                ],
+                "Bakery": [
+                    "Assorted Cookies and Bars"
+                ],
+                "Other Open Stations": [
+                    "Deli",
+                    "Grill",
+                    "Pasta Bar",
+                    "Pizza Bar",
+                    "Soup/Salad Bar",
+                    "Waffles"
+                ]
+            },
+            "Thursday": {
+                "Main Course": [
+                    "Adobo Chicken Tacos"
+                ],
+                "Soups": [
+                    "Chicken Tortilla",
+                    "Red Pepper Gouda"
+                ],
+                "Bakery": [
+                    "Assorted Cookies and Bars"
+                ],
+                "Other Open Stations": [
+                    "Deli",
+                    "Grill",
+                    "Pasta Bar",
+                    "Pizza Bar",
+                    "Soup/Salad Bar",
+                    "Waffles"
+                ]
+            },
+            "Friday": {
+                "Main Course": [
+                    "Mediterranean Herb Cod",
+                    "Vegetarian Chick'n Nugget",
+                    "Popcorn Shrimp",
+                    "Honey Glazed Cornbread",
+                    "Wild Rice Pilaf",
+                    "Steamed Chuckwagon Corn"
+                ],
+                "Soups": [
+                    "Broccoli & Cheese",
+                    "Chicken Dumpling"
+                ],
+                "Bakery": [
+                    "Assorted Cookies and Bars"
+                ],
+                "Other Open Stations": [
+                    "Deli",
+                    "Grill",
+                    "Pasta Bar",
+                    "Pizza Bar",
+                    "Soup/Salad Bar",
+                    "Waffles"
+                ]
+            }
+        }
+    }
+}
