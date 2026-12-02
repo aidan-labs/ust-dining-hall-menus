@@ -2,25 +2,29 @@
 scrape_ust_dining_hall_menus.py
 
 Scrapes weekly menus for the University of St. Thomas dining halls:
-- The View
-- Northsider
-- Cornerstone Kitchen
+- The View: https://www.stthomas.edu/dining/locations/the-view/index.html
+- Northsider: https://www.stthomas.edu/dining/locations/northsider/index.html
+- Cornerstone Kitchen: https://www.stthomas.edu/dining/locations/cornerstone-kitchen/index.html
 
 Each menu is saved into a separate JSON file inside the MENUS_FOLDER.
 """
 
 import json
-import html
 import os
+import re
 from datetime import datetime
 
 import requests
-from bs4 import BeautifulSoup
+import urllib3
+from bs4 import BeautifulSoup, NavigableString, Tag
 
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # Configuration Constants
-DAY_TO_FETCH = "all" # Specify weekday, "all", or None (defaults to today)
-MENUS_FOLDER = "src/data" # Output directory for JSON files
+# Specify weekday, "all", or None (defaults to today)
+DAY_TO_FETCH = "all"
+# Output directory for JSON files
+MENUS_FOLDER = "src/data"
 
 DINING_HALLS = [
     {
@@ -43,6 +47,16 @@ DINING_HALLS = [
     },
 ]
 
+WEEKDAYS = {
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+}
+
 # Ensure output folder exists
 os.makedirs(MENUS_FOLDER, exist_ok=True)
 
@@ -53,25 +67,89 @@ if not DAY_TO_FETCH or DAY_TO_FETCH.lower() == "today":
 DAY_TO_FETCH_LOWER = DAY_TO_FETCH.lower()
 
 
+# Normalize whitespace and strip
+def clean(text):
+    return re.sub(r"\s+", " ", (text or "").replace("\xa0", " ")).strip()
+
+
+# Text directly inside a tag, ignoring nested tags such as child unordered lists
+def own_text(tag):
+    return clean(
+        "".join(str(node) for node in tag.children if isinstance(node, NavigableString))
+    )
+
+
 def extract_menu_items(ul_tag):
     """
     Recursively extract menu items from a <ul> structure.
 
-    Args:
-        ul_tag (BeautifulSoup): The <ul> tag containing menu items.
-
     Returns:
-        list: Nested list of menu items and categories.
+        list: Items (str) and categories ({label: [items]}).
     """
     items = []
     for list_item in ul_tag.find_all("li", recursive=False):
         nested_ul = list_item.find("ul")
         if nested_ul:
-            category_label = html.unescape(str(list_item.contents[0]).strip())
-            items.append({category_label: extract_menu_items(nested_ul)})
+            label = own_text(list_item) or "Items"
+            items.append({label: extract_menu_items(nested_ul)})
         else:
-            items.append(html.unescape(list_item.get_text(strip=True)))
+            text = clean(list_item.get_text())
+            if text:
+                items.append(text)
     return items
+
+
+def extract_cell_items(cell):
+    """
+    Extract items from a table cell.
+
+    Handles plain <ul> cells, plus cells with a <p> heading before a <ul>
+    (e.g. brunch's "<p><strong>Caruso's Breakfast</strong></p><ul>...</ul>").
+    """
+    items = []
+    heading = None
+
+    for child in cell.children:
+        if not isinstance(child, Tag):
+            continue
+        if child.name == "ul":
+            sub_items = extract_menu_items(child)
+            if heading:
+                items.append({heading: sub_items})
+                heading = None
+            else:
+                items.extend(sub_items)
+        elif child.name == "p":
+            text = clean(child.get_text())
+            if text:
+                heading = text
+
+    # A trailing heading with no list after it is just plain text
+    if heading:
+        items.append(heading)
+
+    if not items:
+        text = clean(cell.get_text())
+        if text:
+            items = [text]
+    return items
+
+
+def get_week_label(wrapper, heading_tag):
+    sibling = heading_tag.find_next_sibling("div")
+    if sibling:
+        text = clean(sibling.get_text())
+        if text:
+            return text
+    return "Unknown Week"
+
+
+def station_names(table):
+    header_row = table.find("thead")
+    header_row = header_row.find("tr") if header_row else None
+    if not header_row:
+        return []
+    return [clean(th.get_text()) for th in header_row.find_all("th")]
 
 
 def scrape_menu(url, brunch_day, output_filename, request_timeout=10):
@@ -93,104 +171,81 @@ def scrape_menu(url, brunch_day, output_filename, request_timeout=10):
     soup = BeautifulSoup(response.text, "html.parser")
 
     menu_data = {}
-    meal_blocks = soup.find_all("div", class_="block-table-full-block")
+    special_day_only = bool(brunch_day) and DAY_TO_FETCH_LOWER == brunch_day
 
-    for meal_block in meal_blocks:
-        # Extract meal name
-        meal_name_tag = meal_block.find("h2", class_="block__heading")
-        meal_name_raw = (
-            meal_name_tag.get_text(strip=True) if meal_name_tag else "Unknown Meal"
-        )
-
-        # Extract week label
-        week_tag = meal_block.find("div", class_="paragraph_medium")
-        week_label = week_tag.get_text(strip=True) if week_tag else "Unknown Week"
-
-        # Identify brunch
-        is_brunch = "brunch" in meal_name_raw.lower()
-        meal_name = "Brunch" if is_brunch else meal_name_raw
-
-        # Extract table
-        menu_table = meal_block.find("table", class_="block__table")
-        if not menu_table:
-            continue
-        table_body = menu_table.find("tbody")
-
-        # Handle special brunch/dinner rule
-        special_day_only = brunch_day and (DAY_TO_FETCH_LOWER == brunch_day)
-        if special_day_only and meal_name not in ["Brunch", "Dinner"]:
+    for wrapper in soup.find_all("div", class_="Table__Wrapper"):
+        heading_tag = wrapper.find("h2")
+        table = wrapper.find("table")
+        if not heading_tag or not table:
             continue
 
-        # Handle brunch meal type
+        heading = clean(heading_tag.get_text())  # e.g. "Saturday Brunch Menu"
+        week_label = get_week_label(wrapper, heading_tag)
+        is_brunch = "brunch" in heading.lower()
+
         if is_brunch:
-            brunch_day_name = brunch_day.capitalize() if brunch_day else meal_name_raw
-            if DAY_TO_FETCH_LOWER != "all" and brunch_day_name.lower() != DAY_TO_FETCH_LOWER:
-                continue
+            meal_name = "Brunch"
+        else:
+            meal_name = re.sub(r"\s*menu\s*$", "", heading, flags=re.I) or heading
 
-            first_row = table_body.find("tr")
-            if not first_row:
-                continue
-
-            menu_data.setdefault(week_label, {}).setdefault(meal_name, {})[brunch_day_name] = {}
-
-            for cell in first_row.find_all(["th", "td"]):
-                station_name = cell.get("data-label", "Unknown Station").strip()
-                unordered_list = cell.find("ul")
-                station_items = (
-                    extract_menu_items(unordered_list)
-                    if unordered_list
-                    else [html.unescape(cell.get_text(strip=True))]
-                )
-                menu_data[week_label][meal_name][brunch_day_name][station_name] = (
-                    station_items
-                )
+        if special_day_only and meal_name not in ("Brunch", "Dinner"):
             continue
 
-        # Handle dinner or other meals
-        for table_row in table_body.find_all("tr"):
-            day_cell = table_row.find("th", scope="row")
-            if not day_cell:
+        table_body = table.find("tbody")
+        if not table_body:
+            continue
+
+        columns = station_names(table)
+        has_day_column = bool(columns) and columns[0].lower() == "day of week"
+
+        for row in table_body.find_all("tr"):
+            cells = row.find_all(["th", "td"], recursive=False)
+            if not cells:
                 continue
-            day_name = html.unescape(day_cell.get_text(strip=True))
+
+            if has_day_column:
+                # First cell is the day; the rest are stations
+                day_name = clean(cells[0].get_text())
+                station_cells = cells[1:]
+            else:
+                # Brunch-style table: one row, no day column
+                first_word = heading.split()[0] if heading else ""
+                if first_word.lower() in WEEKDAYS:
+                    day_name = first_word.capitalize()
+                elif brunch_day:
+                    day_name = brunch_day.capitalize()
+                else:
+                    day_name = "Brunch"
+                station_cells = cells
 
             if DAY_TO_FETCH_LOWER != "all" and day_name.lower() != DAY_TO_FETCH_LOWER:
                 continue
 
-            if special_day_only and meal_name != "Dinner":
-                continue
+            day_dict = (
+                menu_data.setdefault(week_label, {})
+                .setdefault(meal_name, {})
+                .setdefault(day_name, {})
+            )
 
-            menu_data.setdefault(week_label, {}).setdefault(meal_name, {})[day_name] = {}
+            for cell in station_cells:
+                station_name = clean(cell.get("data-label", "")) or "Unknown Station"
+                day_dict[station_name] = extract_cell_items(cell)
 
-            for cell in table_row.find_all(["th", "td"]):
-                station_name = cell.get("data-label", "Unknown Station").strip()
-                unordered_list = cell.find("ul")
-                station_items = (
-                    extract_menu_items(unordered_list)
-                    if unordered_list
-                    else [html.unescape(cell.get_text(strip=True))]
-                )
-                menu_data[week_label][meal_name][day_name][station_name] = (
-                    station_items
-                )
+    # Ensure brunch comes before dinner on sites that have both
+    for week_label, meal_dict in menu_data.items():
+        if "Brunch" in meal_dict and "Dinner" in meal_dict:
+            reordered = {}
+            for meal, value in meal_dict.items():
+                if meal == "Dinner":
+                    continue
+                reordered[meal] = value
+                if meal == "Brunch":
+                    reordered["Dinner"] = meal_dict["Dinner"]
+            if "Dinner" not in reordered:
+                reordered["Dinner"] = meal_dict["Dinner"]
+            menu_data[week_label] = reordered
 
-    # Ensure brunch comes before dinner on special days
-    if brunch_day:
-        for week_label, meal_dict in menu_data.items():
-            if "Brunch" in meal_dict and "Dinner" in meal_dict:
-                reordered_meals = {}
-                for meal in meal_dict:
-                    if meal == "Brunch":
-                        reordered_meals["Brunch"] = meal_dict["Brunch"]
-                    elif meal == "Dinner":
-                        reordered_meals["Dinner"] = meal_dict["Dinner"]
-                    else:
-                        reordered_meals[meal] = meal_dict[meal]
-                menu_data[week_label] = reordered_meals
-
-    # Build full path inside MENUS_FOLDER
     output_path = os.path.join(MENUS_FOLDER, output_filename)
-
-    # Save result to JSON
     with open(output_path, "w", encoding="utf-8") as file:
         json.dump(menu_data, file, indent=4, ensure_ascii=False)
 
