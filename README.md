@@ -2,6 +2,10 @@
 
 A web application for displaying University of St. Thomas dining hall menus.
 
+- The View: https://www.stthomas.edu/dining/locations/the-view/index.html
+- Northsider: https://www.stthomas.edu/dining/locations/northsider/index.html
+- Cornerstone Kitchen: https://www.stthomas.edu/dining/locations/cornerstone-kitchen/index.html
+
 ## Features
 
 - **Multi-dining hall support**: The View, Northsider, and Cornerstone Kitchen
