@@ -23,7 +23,8 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   color: var(--color-text);
@@ -55,7 +56,9 @@ body {
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 .error button {
@@ -319,7 +322,9 @@ footer a:hover {
   justify-content: center;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
   z-index: 100;
-  transition: transform 0.2s, background 0.2s;
+  transition:
+    transform 0.2s,
+    background 0.2s;
 }
 
 .nav-toggle:hover {
@@ -406,7 +411,7 @@ footer a:hover {
     bottom: 2rem;
     right: 2rem;
   }
-  
+
   .quick-nav {
     bottom: 6rem;
     right: 2rem;
@@ -418,24 +423,24 @@ footer a:hover {
   body {
     padding: 2rem;
   }
-  
+
   h1 {
     font-size: 2rem;
   }
-  
+
   header {
     margin-bottom: 3rem;
   }
-  
+
   .filter-label {
     width: auto;
     margin-bottom: 0;
   }
-  
+
   .filter-buttons {
     width: auto;
   }
-  
+
   .meal-card {
     padding: 1.5rem;
   }

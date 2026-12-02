@@ -11,8 +11,9 @@ A web application for displaying University of St. Thomas dining hall menus.
 ## Menu Data
 
 Menu data is stored in JSON format in the `src/data/` directory:
+
 - `current-view-menu.json`
-- `current-northsider-menu.json` 
+- `current-northsider-menu.json`
 - `current-cornerstone-menu.json`
 
 ## Python Scraper
@@ -31,10 +32,11 @@ A GitHub Actions workflow called `scrape-and-deploy` runs the scraper automatica
 
 How I got the scraper and automatic deployment running:
 
-1. **Configure GitHub Pages**  
-   - Go to **Settings → Pages → Source**.  
+1. **Configure GitHub Pages**
+   - Go to **Settings → Pages → Source**.
    - Change the source to **GitHub Actions**.
    - Use the following configuration:
+
 ```
 name: Scrape menus and deploy to GitHub Pages
 
@@ -98,5 +100,5 @@ jobs:
         uses: actions/deploy-pages@v4
 ```
 
-2. **Trigger the workflow**  
+2. **Trigger the workflow**
    - Either wait for the scheduled job or trigger it manually from the **Actions** tab.
