@@ -135,20 +135,19 @@
         "Lunch": {
             "Monday": {
                 "Main Course": [
-                    "Sloppy Joes",
-                    "Seasoned Cod",
-                    "Steamed Broccoli",
-                    "Vegan Baked Beans"
+                    "Kielbasa w/Onions & Peppers",
+                    "Mediterranean Cod",
+                    "Apple Sause",
+                    "Brown Rice",
+                    "Roasted Zucchini"
                 ],
                 "Your Call": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats": [
-                    "Chicken Chow Mein",
-                    "Tofu Chow Mein",
-                    "Vegetable Egg Rolls",
-                    "Coconut Basmati Rice",
-                    "Asian Blend Vegetables"
+                    "Beef Lasagna",
+                    "Vegetable Lasagna",
+                    "Garlic Toast"
                 ],
                 "Bakery": [
                     "Snickers Cookies",
@@ -185,13 +184,23 @@
                     "Honey Glazed Cornbread"
                 ],
                 "Your Call": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats": [
-                    "BBQ Beef Sandwich",
-                    "Vegan BBQ Oyster Mushrooms",
-                    "Basil Mango Fruit Salad",
-                    "Wedge Cut French Fries"
+                    {
+                        "Tostada": [
+                            "Taco Meat",
+                            "Tostada Shell",
+                            "Monterey Jack Cheese",
+                            "Sour Cream",
+                            "Pico de Gallo",
+                            "Pico de Gallo",
+                            "Guacamole",
+                            "Iceberg Lettuce",
+                            "Pickled Red Onion",
+                            "Diced Tomatoes"
+                        ]
+                    }
                 ],
                 "Bakery": [
                     "Ginger Molasses Cookies",
@@ -222,7 +231,7 @@
                     "Peas & Carrots"
                 ],
                 "Your Call": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats": [
                     "Red Thai Coconut Chicken Curry",
@@ -253,25 +262,25 @@
                     "Steamed Vegetables"
                 ],
                 "Your Call": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats": [
                     {
-                        "Burrito Bar": [
-                            "BBQ Barbacoa Beef",
+                        "Sesame Chicken Burrito": [
+                            "Sesame Chicken",
+                            "Chow Mein Noodles",
+                            "Brown Rice",
                             "Flour Tortillas",
-                            "Shredded Cheese",
-                            "Sour Cream",
-                            "Pico de Gallo",
-                            "Picante Salsa",
-                            "Guacamole",
-                            "Black Beans",
-                            "Shredded Lettuce",
-                            "Black Olives",
-                            "Peppers & Onions"
+                            "Sweet Chili Sauce",
+                            "Teriyaki Glaze",
+                            "Sriracha Mayonnaise",
+                            "Lettuce",
+                            "Mung Bean Sprout",
+                            "Cilantro",
+                            "Red Onion & Red Bell Pepper",
+                            "Pickled Carrots & Cucumber"
                         ]
-                    },
-                    "Cilantro Lime Rice"
+                    }
                 ],
                 "Bakery": [
                     "Cranberry Walnut White Chocolate Cookies",
@@ -297,7 +306,7 @@
                     "Honey Glazed Cornbread"
                 ],
                 "Your Call": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats": [
                     "Italian Pork Sausage Patty",
@@ -364,7 +373,7 @@
                     "Roasted Brussels Sprouts"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
                     "Red Pepper Scallion Chicken",
@@ -389,29 +398,29 @@
             },
             "Tuesday": {
                 "Main Course": [
-                    "Carved Ham w/Pineapple",
-                    "Seasoned Cod",
-                    "Vegetarian Quinoa Stuffed Red Peppers",
-                    "Au Gratin Potatoes",
-                    "Green Beans"
+                    "Corn Dogs & Deep Fried Pickles",
+                    "Little Smokies w/BBQ Sauce",
+                    "Potato Skins w/Cheese & Bacon",
+                    "Seasoned Sour Cream",
+                    "Roasted Cauliflower"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
                     {
-                        "Fajita Bar": [
-                            "Chicken Fajita Meat",
-                            "Flour Tortilla",
-                            "Shredded Cheese",
-                            "Black Beans",
+                        "Tostada": [
+                            "Taco Meat",
+                            "Tostada Shell",
+                            "Monterey Jack Cheese",
+                            "Iceberg Lettuce",
                             "Sour Cream",
                             "Guacamole",
-                            "Picante Sauce",
-                            "Shredded Lettuce"
+                            "Pico de Gallo",
+                            "Pickled Red Onions",
+                            "Diced Tomatoes"
                         ]
-                    },
-                    "Spanish Rice"
+                    }
                 ],
                 "Bakery": [
                     "Ginger Molasses Cookies",
@@ -429,14 +438,13 @@
             },
             "Wednesday": {
                 "Main Course": [
-                    "Corn Dog",
-                    "Deep Fried Pickles",
-                    "Little Smokies w/BBQ Sauce",
-                    "Potato Skins w/Cheese & Bacon",
-                    "Roasted Cauliflower"
+                    "Beef Pot Roast",
+                    "Seasoned Cod",
+                    "Garlic Mashed Potatoes",
+                    "Roasted Green Top Carrots"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
                     "Jerk Chicken with Pineapple Salsa",
@@ -462,28 +470,32 @@
             },
             "Thursday": {
                 "Main Course": [
-                    "Beef Pot Roast",
+                    "Carved Ham w/Pineapple",
                     "Seasoned Cod",
-                    "Garlic Mashed Potatoes",
-                    "Roasted Green Top Carrots"
+                    "Au Gratin Potatoes",
+                    "Vegetarian Quinoa Stuffed Peppers",
+                    "Green Beans"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
                     {
-                        "Carnitas Burritos": [
-                            "Pork Carnitas Meat",
-                            "Flour Tortilla",
-                            "Shredded Cheese",
-                            "Black Beans",
-                            "Sour Cream",
-                            "Guacamole",
-                            "Picante Sauce",
-                            "Pico de Gallo"
+                        "Sesame Chicken Burrito": [
+                            "Sesame Chicken",
+                            "Chow Mein Noodles",
+                            "Brown Rice",
+                            "Flour Tortillas",
+                            "Sweet Chili Sauce",
+                            "Teriyaki Glaze",
+                            "Sriracha Mayonnaise",
+                            "Lettuce",
+                            "Mung Bean Sprout",
+                            "Cilantro",
+                            "Red Onion & Red Bell Pepper",
+                            "Pickled Carrots & Cucumber"
                         ]
-                    },
-                    "Cilantro Lime Rice"
+                    }
                 ],
                 "Bakery": [
                     "Cranberry Walnut White Chocolate Cookies",
@@ -507,7 +519,7 @@
                     "Green Beans"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Bar"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
                     "Beef Lasagna",
@@ -537,15 +549,14 @@
                     "Broccoli"
                 ],
                 "Your Call Station": [
-                    "Greek Nacho Fry"
+                    "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
-                    "BBQ Pork Tenderloin",
-                    "Vegan BBQ Chick'n",
-                    "Southern Style Biscuits",
-                    "Vegan Baked Beans",
-                    "Coleslaw",
-                    "Corn"
+                    "Hoisin Pork Belly",
+                    "Grilled Bok Choy",
+                    "Sushi Rice",
+                    "Asian Pickled Cucumbers",
+                    "Fried Tofu"
                 ],
                 "Bakery": [
                     "Caramel Chocolate Chip Cookies",
