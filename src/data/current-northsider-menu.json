@@ -1,5 +1,5 @@
 {
-    "Weeks 2 & 4": {
+    "Weeks 1 & 3": {
         "Breakfast": {
             "Monday": {
                 "Carvery": [
@@ -9,8 +9,8 @@
                     "Pork Sausage Link"
                 ],
                 "Breakfast Bar": [
-                    "Vegetarian Strata",
-                    "Tater Tots",
+                    "Italian Scramble",
+                    "Chocolate Chip Pancakes with Syrup",
                     "Vegetarian Sausage Patty"
                 ],
                 "Salad Bar": [
@@ -18,8 +18,8 @@
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Lemon Poppyseed Muffin",
-                    "Apple Turnover"
+                    "Apple Cinnamon Muffin",
+                    "Assorted Mini Danish Pastries"
                 ],
                 "Other Open Stations": [
                     "Waffle & Toppings"
@@ -33,17 +33,17 @@
                     "Pork Sausage Link"
                 ],
                 "Breakfast Bar": [
-                    "Scrambled Eggs with Cheese",
-                    "Tater Tots",
-                    "Vegetarian Sausage Patty"
+                    "Cheddar & Scallion Egg Bake",
+                    "Southern Style Biscuit",
+                    "Wedge Cut French Fries"
                 ],
                 "Salad Bar": [
                     "Breakfast Yogurt Bar",
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Blueberry Muffins",
-                    "Chocolate Frosted Donut"
+                    "Mini Cinnamon Rolls",
+                    "Chocolate Chip Muffin"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -57,17 +57,16 @@
                     "Pork Sausage Link"
                 ],
                 "Breakfast Bar": [
-                    "French Toast Sticks",
-                    "Strawberry Sauce & Syrup",
-                    "Scrambled Eggs"
+                    "Tex Mex Egg Scramble",
+                    "Hash Brown Triangle"
                 ],
                 "Salad Bar": [
                     "Breakfast Yogurt Bar",
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Mini Cinnamon Rolls",
-                    "Orange Blossom Muffins"
+                    "Apple Turnover",
+                    "Orange Blossom Muffin"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -81,15 +80,17 @@
                     "Pork Sausage Link"
                 ],
                 "Breakfast Bar": [
-                    "Southwest Breakfast Bowl"
+                    "Haystack Egg Scramble",
+                    "Cheesy Hashbrowns",
+                    "Vegetarian Sausage Patty"
                 ],
                 "Salad Bar": [
                     "Breakfast Yogurt Bar",
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Banana Nut Muffins",
-                    "Mini Assorted Danishes"
+                    "Cappuccino Muffins",
+                    "Glazed Cake Donut"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -103,16 +104,17 @@
                     "Pork Sausage Link"
                 ],
                 "Breakfast Bar": [
-                    "Florentine Egg Omelette",
-                    "Wedge Cut French Fries"
+                    "Over Medium Fried Egg",
+                    "Potato O'Brien",
+                    "Vegetarian Sausage Patty"
                 ],
                 "Salad Bar": [
                     "Breakfast Yogurt Bar",
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Assorted Mini Danishes",
-                    "Banana Nut Muffins"
+                    "Blueberry Muffins",
+                    "Mini Caramel Rolls"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -120,30 +122,29 @@
             }
         }
     },
-    "Week 2": {
+    "Week 3": {
         "Lunch": {
             "Monday": {
                 "Carvery": [
-                    "Brooklyn Chopped Cheese",
-                    "Tater Tots"
+                    "Pork Belly Bahn Mi",
+                    "Straight Cut French Fries"
                 ],
                 "SautÃ©": [
-                    "Chicken Parmesan Sandwich",
-                    "Eggplant Parmesan Sandwich",
-                    "Vegetable Pasta Salad"
+                    "Chicken Artichoke Sandwich",
+                    "Wheat Berry Salad"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Chocolate Chip Cookies",
-                    "Apple Crisp"
+                    "Chocolate Chocolate Chip Cookies",
+                    "Coconut Caramel Devil's Food Cake"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southwest Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar",
                     "Waffle Bar"
@@ -151,24 +152,25 @@
             },
             "Tuesday": {
                 "Carvery": [
-                    "Comfort Mac & Cheese"
+                    "Wiseguy Sandwich",
+                    "Wedge Cut Fries"
                 ],
                 "SautÃ©": [
-                    "Jamaican Jerk Burger",
-                    "Straight Cut Fries"
+                    "Chicken Carbonara",
+                    "Cucumber Tomato Salad"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Ginger Molasses Cookies",
+                    "Oatmeal Butterscotch Cookie",
                     "Rice Krispie Bars"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southwest Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar",
                     "Waffle Bar"
@@ -176,8 +178,8 @@
             },
             "Wednesday": {
                 "Carvery": [
-                    "Beer Braised Ham Sandwich",
-                    "Straight Cut Fries"
+                    "Beef and Broccoli",
+                    "Cream Cheese Wontons"
                 ],
                 "SautÃ©": [
                     "Boneless or Traditional Wings",
@@ -187,16 +189,16 @@
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "White Cake with White Frosting",
-                    "Snickers Cookies"
+                    "Chocolate Brownie",
+                    "Peanut Butter Cookie"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southwest Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar",
                     "Waffle Bar"
@@ -204,26 +206,24 @@
             },
             "Thursday": {
                 "Carvery": [
-                    "Chicago Dog",
-                    "Red Royale Potato Salad"
+                    "Shrimp Curry"
                 ],
                 "SautÃ©": [
-                    "Philly Cheesesteak",
-                    "Portabella Cheesesteak",
-                    "French Fries"
+                    "Cubano Sandwich",
+                    "Vegetarian Dirty Rice"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Cranberry Walnut White Chocolate Cookies",
-                    "Scotcheroos"
+                    "Sugar Cookies",
+                    "Carrot Cake with Cream Cheese Frosting"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southwest Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar",
                     "Waffle Bar"
@@ -231,26 +231,28 @@
             },
             "Friday": {
                 "Carvery": [
-                    "Hawaiian Chicken Sandwich",
-                    "Sweet Potato Waffle Fries"
+                    "Super Foods Bowl",
+                    "Coconut Quinoa",
+                    "Maple Roasted Sweet Potatoes",
+                    "Northern Beans",
+                    "Toasted Coconut"
                 ],
                 "SautÃ©": [
-                    "Seafood Roll",
-                    "Coleslaw",
-                    "Straight Cut Fries"
+                    "Sloppy Joes",
+                    "Tater Tots"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Chocolate Brownie",
-                    "Reese's Pieces Cookies"
+                    "Chocolate Peanut Butter M&M Cookie",
+                    "Scotcheroos"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southwest Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar",
                     "Waffle Bar"
@@ -259,23 +261,23 @@
         },
         "Brunch": {
             "Sunday": {
-                "Carvery": [
-                    "Chicken & Waffles"
+                "Carvery Station": [
+                    "Scrambled Eggs with Corn Salsa Bacon & Corn Pancakes Sausage Link"
                 ],
-                "SautÃ©": [
-                    "Italian Scramble",
-                    "Cheese Enchiladas",
-                    "Chorizo Sausage"
+                "Saute Station": [
+                    "Cinnamon Roll French Toast",
+                    "Scrambled Eggs",
+                    "Bacon"
                 ],
                 "Unknown Station": [],
-                "Flatbreads": [
-                    "Belgian Waffle with Syrup",
-                    "Scrambled Eggs",
+                "Flatbreads Station": [
+                    "Scrambled Eggs with Corn Salsa",
+                    "Tater Tots",
                     "Vegetarian Sausage Patty"
                 ],
                 "Bakery": [
-                    "Orange Muffins",
-                    "Glazed Donut Holes"
+                    "Cranberry Orange Muffins",
+                    "White Yeast Donuts"
                 ],
                 "Other Open Stations": [
                     "Soup/Salad Bar",
@@ -286,63 +288,59 @@
         "Dinner": {
             "Monday": {
                 "Carvery": [
-                    "Beef and Pork Meatloaf",
-                    "Bacon Cheddar Mashed Potatoes",
-                    "Steamed Broccoli"
+                    "Oven Roasted Chicken Breast",
+                    "Rosemary and Garlic Roasted Potatoes",
+                    "Steamed Vegetable Blend"
                 ],
                 "SautÃ©": [
-                    "Chicken Piccata",
-                    "Wild Rice Pilaf",
-                    "Italian Vegetable Blend"
+                    "Loaded Baked Potatoes"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Chocolate Chip Cookies",
-                    "Apple Crisp"
+                    "Chocolate Chocolate Chip Cookies",
+                    "Coconut Caramel Devil's Food Cake"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southern Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar"
                 ]
             },
             "Tuesday": {
                 "Carvery": [
-                    "Salisbury Steak",
-                    "Mashed Potatoes and Gravy",
-                    "Roasted Brussels Sprouts"
+                    "Pork Bulgogi"
                 ],
                 "SautÃ©": [
-                    "Chicken Florentine Pasta Bake",
-                    "Garlic Toast",
-                    "Steamed Broccoli"
+                    "Chicken Parmesan",
+                    "Eggplant Parmesan",
+                    "Italian Vegetables"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Ginger Molasses Cookies",
+                    "Oatmeal Butterscotch Cookies",
                     "Rice Krispie Bars"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southern Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar"
                 ]
             },
             "Wednesday": {
                 "Carvery": [
-                    "Beef Au Poivre",
-                    "Smashed Red Potatoes",
-                    "Steamed Green Beans"
+                    "Porchetta",
+                    "Scalloped Potatoes",
+                    "Roasted Brussels Sprouts"
                 ],
                 "SautÃ©": [
                     "Boneless or Traditional Wings",
@@ -352,93 +350,101 @@
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "White Cake with White Frosting",
-                    "Snickers Cookies"
+                    "Peanut Butter Cookies",
+                    "Chocolate Brownies"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southern Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar"
                 ]
             },
             "Thursday": {
                 "Carvery": [
-                    "Rotisserie Chicken Provencal",
-                    "Wedge Cut Fries",
-                    "Roasted Zucchini"
+                    "Christmas Dinner",
+                    "Prime Rib",
+                    "Carved Ham",
+                    "Cheesy Hashbrowns",
+                    "Roasted Broccolini"
                 ],
                 "SautÃ©": [
-                    "Ham Polenta"
+                    "Christmas Dinner",
+                    "Prime Rib",
+                    "Carved Ham",
+                    "Cheesy Hashbrowns",
+                    "Roasted Broccolini",
+                    "Roasted Winter Squash"
                 ],
                 "Flatbreads": [
-                    "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Artisan Bread"
                 ],
                 "Bakery": [
-                    "Cranberry Walnut White Chocolate Cookies",
-                    "Scotcheroos"
+                    "Christmas Cookies",
+                    "Cheesecake Bars",
+                    "Christmas Cupcakes"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
-                    "Soup/Salad Bar",
-                    "Superfoods Bar"
+                    "Christmas Dinner",
+                    "Prime Rib",
+                    "Carved Ham",
+                    "Cheesy Hashbrowns",
+                    "Roasted Broccolini",
+                    "Lobster Bisque",
+                    "Roasted Red Pepper Gouda",
+                    "Limited Salad Bar"
                 ]
             },
             "Friday": {
                 "Carvery": [
-                    "Fish and Chips",
-                    "Coleslaw"
+                    "Chicken Enchilada",
+                    "Cheese Enchilada"
                 ],
                 "SautÃ©": [
-                    "Beef Bordelaise",
-                    "Mashed Potatoes",
-                    "Roasted Carrots"
+                    "Blackened Salmon",
+                    "Butternut Squash Risotto"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Reese's Pieces Cookies",
-                    "Brownie's"
+                    "Chocolate Peanut Butter M&M Cookies",
+                    "Scotcheroos"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southern Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar"
                 ]
             },
             "Sunday": {
                 "Carvery": [
-                    "Chicken Pot Pie",
-                    "Steamed Green Beans"
+                    "Beef Stroganoff"
                 ],
                 "SautÃ©": [
-                    "Beef Lasagna",
-                    "Vegetable Lasagna",
-                    "Garlic Breadsticks"
+                    "Chicken Cordon Bleu",
+                    "Au Gratin Potatoes",
+                    "Steamed Green Beans"
                 ],
                 "Flatbreads": [
                     "Margherita",
-                    "Broccoli Pesto",
-                    "Greek",
-                    "Mushroom Asparagus Gouda"
+                    "Apple Brie",
+                    "Spinach Artichoke",
+                    "Tomato Kale"
                 ],
                 "Bakery": [
-                    "Birthday Cake Cookies",
-                    "Red Velvet Cake with Cream Cheese Frosting"
+                    "Double Chocolate Chip Mint Cookie",
+                    "Cinnamon Streusel Coffee Cake"
                 ],
                 "Other Open Stations": [
-                    "Grill - Asian Bowl",
+                    "Grill - Southern Bowl",
                     "Soup/Salad Bar",
                     "Superfoods Bar"
                 ]

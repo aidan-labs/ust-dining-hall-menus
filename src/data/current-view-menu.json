@@ -1,7 +1,33 @@
 {
-    "Week 2": {
+    "Week 3": {
         "Breakfast": {
             "Monday": {
+                "Main Course": [
+                    "Croissant",
+                    "English Muffins",
+                    "Canadian Bacon",
+                    "Sausage or Turkey Patty",
+                    "American Cheese",
+                    "Eggs",
+                    "Triangle Potato"
+                ],
+                "Greens Station": [
+                    "Oatmeal & Toppings",
+                    "Breakfast Salad Bar",
+                    "Honeydew"
+                ],
+                "Your Call Station": [
+                    "Eggs & Omelet Bar"
+                ],
+                "Bakery": [
+                    "Apple Cinnamon Muffin",
+                    "Mini Assorted Danish Pastries"
+                ],
+                "Other Open Stations": [
+                    "Waffle & Toppings"
+                ]
+            },
+            "Tuesday": {
                 "Main Course": [
                     "Croissant",
                     "English Muffins",
@@ -20,33 +46,8 @@
                     "Eggs & Omelet Bar"
                 ],
                 "Bakery": [
-                    "Lemon Poppyseed Muffins",
-                    "Apple Turnover"
-                ],
-                "Other Open Stations": [
-                    "Waffle & Toppings"
-                ]
-            },
-            "Tuesday": {
-                "Main Course": [
-                    "Croissant",
-                    "English Muffins",
-                    "Canadian Bacon",
-                    "Sausage or Turkey Patty",
-                    "American Cheese",
-                    "Eggs",
-                    "Triangle Potato"
-                ],
-                "Greens Station": [
-                    "Oatmeal & Toppings",
-                    "Breakfast Salad Bar"
-                ],
-                "Your Call Station": [
-                    "Eggs & Omelet Bar"
-                ],
-                "Bakery": [
-                    "Blueberry Muffins",
-                    "Chocolate Donuts"
+                    "Chocolate Chip Muffins",
+                    "Mini Cinnamon Rolls"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -65,14 +66,14 @@
                 "Greens Station": [
                     "Oatmeal & Toppings",
                     "Breakfast Salad Bar",
-                    "Cantaloupe"
+                    "Mango"
                 ],
                 "Your Call Station": [
                     "Eggs & Omelet Bar"
                 ],
                 "Bakery": [
                     "Orange Blossom Muffins",
-                    "Mini Cinnamon Rolls"
+                    "Apple Turnover"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings",
@@ -92,14 +93,14 @@
                 "Greens Station": [
                     "Oatmeal & Toppings",
                     "Breakfast Salad Bar",
-                    "Lunch Bunch Grapes"
+                    "Cantaloupe"
                 ],
                 "Your Call Station": [
                     "Eggs & Omelet Bar"
                 ],
                 "Bakery": [
                     "Cappuccino Muffins",
-                    "Mini Assorted Danish Pastries"
+                    "Chocolate Cake Donuts"
                 ],
                 "Other Open Stations": [
                     "Waffles & Toppings"
@@ -118,13 +119,13 @@
                 "Greens Station": [
                     "Oatmeal & Toppings",
                     "Breakfast Salad Bar",
-                    "Kiwi"
+                    "Lunch Bunch Grapes"
                 ],
                 "Your Call Station": [
                     "Eggs & Omelet Bar"
                 ],
                 "Bakery": [
-                    "Chocolate Chip Muffins",
+                    "Blueberry Muffins",
                     "Mini Caramel Rolls"
                 ],
                 "Other Open Stations": [
@@ -135,23 +136,24 @@
         "Lunch": {
             "Monday": {
                 "Main Course": [
-                    "Kielbasa w/Onions & Peppers",
-                    "Mediterranean Cod",
-                    "Apple Sause",
-                    "Brown Rice",
-                    "Roasted Zucchini"
+                    "BBQ Pulled Pork Sandwich",
+                    "BBQ Haddock",
+                    "Chili Lime Superfoods Coleslaw",
+                    "Honey Glazed Cornbread"
                 ],
                 "Your Call": [
-                    "Pad Thai Stir Fry"
+                    "Superfood Bar"
                 ],
                 "World Eats": [
-                    "Beef Lasagna",
-                    "Vegetable Lasagna",
-                    "Garlic Toast"
+                    "Sesame Chicken",
+                    "Vegan Sesame Chick'n",
+                    "Vegetable Egg Roll",
+                    "Coconut Basmati Rice",
+                    "Asian Blend Vegetables"
                 ],
                 "Bakery": [
-                    "Snickers Cookies",
-                    "Apple Crisp"
+                    "Chocolate Chocolate Chip Cookies",
+                    "Coconut Caramel Devil's Food Cake"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -165,45 +167,35 @@
             },
             "Tuesday": {
                 "Main Course": [
-                    {
-                        "Chili Bar": [
-                            "3 Alarm Chili",
-                            "Vegetarian Chili",
-                            "White Chicken Chili"
-                        ]
-                    },
-                    {
-                        "Toppings": [
-                            "Frito Corn Chips",
-                            "Shredded Cheese",
-                            "Sour Cream",
-                            "Diced Onions"
-                        ]
-                    },
-                    "Chuckwagon Corn",
-                    "Honey Glazed Cornbread"
+                    "Grilled Chicken Piccata",
+                    "Vegetarian Chick'n Piccata",
+                    "Cod Piccata",
+                    "Wild Rice Blend",
+                    "Steamed Broccoli"
                 ],
                 "Your Call": [
-                    "Pad Thai Stir Fry"
+                    "Superfood Bar"
                 ],
                 "World Eats": [
                     {
-                        "Tostada": [
-                            "Taco Meat",
-                            "Tostada Shell",
-                            "Monterey Jack Cheese",
+                        "Barbacoa Burrito": [
+                            "BBQ Beef Barbacoa",
+                            "Flour Tortilla",
+                            "Shredded Cheese",
+                            "Black Beans",
                             "Sour Cream",
-                            "Pico de Gallo",
-                            "Pico de Gallo",
                             "Guacamole",
-                            "Iceberg Lettuce",
-                            "Pickled Red Onion",
-                            "Diced Tomatoes"
+                            "Picante Salsa",
+                            "Cilantro Lime Rice",
+                            "Pico de Gallo",
+                            "Shredded Lettuce",
+                            "Black Olives",
+                            "Sauteed Peppers & Onions"
                         ]
                     }
                 ],
                 "Bakery": [
-                    "Ginger Molasses Cookies",
+                    "Oatmeal Butterscotch Cookies",
                     "Rice Krispie Bars"
                 ],
                 "Other Open Stations": [
@@ -218,31 +210,31 @@
             },
             "Wednesday": {
                 "Main Course": [
-                    "Chicken Nuggets",
+                    "Chicken Tenders",
                     "Vegan Chick'n Nuggets",
                     {
-                        "Dipping Sauces:": [
-                            "Buffalo",
-                            "Light Ranch Dressing"
+                        "Dips:": [
+                            "Ranch",
+                            "Blue Cheese",
+                            "Buffalo Sauce"
                         ]
                     },
                     "Chili Crusted Haddock",
-                    "Wild Rice Blend",
-                    "Peas & Carrots"
+                    "Red Royale Potato Salad",
+                    "Celery Sticks"
                 ],
                 "Your Call": [
-                    "Pad Thai Stir Fry"
+                    "Superfood Bar"
                 ],
                 "World Eats": [
-                    "Red Thai Coconut Chicken Curry",
-                    "Spicy Potato Curry",
-                    "Basmati Rice",
-                    "Stir Fry Vegetables",
-                    "Naan Bread"
+                    "BBQ Pulled Pork Sandwich",
+                    "Vegetarian Baked Beans",
+                    "Coleslaw",
+                    "Mac & Cheese"
                 ],
                 "Bakery": [
-                    "Snickers Cookies",
-                    "White Cake w/Frosting"
+                    "Peanut Butter Cookies",
+                    "Double Chocolate Brownies"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -256,35 +248,33 @@
             },
             "Thursday": {
                 "Main Course": [
-                    "Buffalo Chicken Sandwich",
-                    "Seasoned Cod",
-                    "Wedge Cut French Fries",
-                    "Steamed Vegetables"
+                    "Italian Meatball Sandwich",
+                    "Italian Mushroom Sandwich",
+                    "Mediterranean Cod",
+                    "Roasted Cauliflower"
                 ],
                 "Your Call": [
-                    "Pad Thai Stir Fry"
+                    "Superfood Bar"
                 ],
                 "World Eats": [
                     {
-                        "Sesame Chicken Burrito": [
-                            "Sesame Chicken",
-                            "Chow Mein Noodles",
-                            "Brown Rice",
-                            "Flour Tortillas",
-                            "Sweet Chili Sauce",
-                            "Teriyaki Glaze",
-                            "Sriracha Mayonnaise",
-                            "Lettuce",
-                            "Mung Bean Sprout",
-                            "Cilantro",
-                            "Red Onion & Red Bell Pepper",
-                            "Pickled Carrots & Cucumber"
+                        "Chicken Nachos": [
+                            "Fajita Chicken Strips",
+                            "Corn Tortilla Chips",
+                            "American Cheese Sauce",
+                            "Black Beans",
+                            "Sour Cream",
+                            "Pico de Gallo",
+                            "Picante Sauce",
+                            "Guacamole",
+                            "Sliced Black Olives",
+                            "Shredded Lettuce"
                         ]
                     }
                 ],
                 "Bakery": [
-                    "Cranberry Walnut White Chocolate Cookies",
-                    "Rice Krispie Scotcheroos"
+                    "Sugar Cookies",
+                    "Carrot Cake w/Cream Cheese Frosting"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -298,26 +288,32 @@
             },
             "Friday": {
                 "Main Course": [
-                    "Popcorn Shrimp",
-                    "Vegan Chick'n Nuggets",
-                    "Mediterranean Cod",
-                    "Wild Rice Pilaf",
-                    "Peas & Carrots",
-                    "Honey Glazed Cornbread"
+                    "Battered Fried Cod",
+                    "Vegetarian Beer Battered Tofu",
+                    "Seasoned Cod",
+                    "Wedge Cut French Fries",
+                    "Coleslaw"
                 ],
                 "Your Call": [
-                    "Pad Thai Stir Fry"
+                    "Superfood Bar"
                 ],
                 "World Eats": [
-                    "Italian Pork Sausage Patty",
-                    "Vegan Chick'n w/Red Sauce",
-                    "Artichoke Dip",
-                    "Garlic Toast",
-                    "Italian Vegetable Blend"
+                    {
+                        "Carnitas Tacos": [
+                            "Vegan Mushroom Street Tacos",
+                            "Flour Tortilla",
+                            "Chuckwagon Corn w/Black Beans",
+                            "Mango Salsa",
+                            "Pico de Gallo",
+                            "Guacamole",
+                            "Shredded Lettuce",
+                            "Sour Cream"
+                        ]
+                    }
                 ],
                 "Bakery": [
-                    "Reeses Pieces Cookies",
-                    "Double Chocolate Brownies"
+                    "Chocolate Peanut Butter M&M Cookies",
+                    "Scotcheroos"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -343,15 +339,17 @@
                     }
                 ],
                 "World Eats Station": [
-                    "Beef Bulgogi"
+                    "Chicken Parmesan",
+                    "Eggplant Parmesan",
+                    "Green Beans"
                 ],
                 "Greens Station": [
                     "Breakfast Bar",
                     "Oatmeal & Toppings"
                 ],
                 "Bakery": [
-                    "Cappuccino Muffin",
-                    "White Cake Donuts"
+                    "Banana Nut Muffins",
+                    "Glazed Donut Holes"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -367,24 +365,26 @@
         "Dinner": {
             "Monday": {
                 "Main Course": [
-                    "Beef Bourguignon",
-                    "Seasoned Cod",
-                    "Mashed Potatoes",
-                    "Roasted Brussels Sprouts"
+                    "Country Fried Steak",
+                    "Steak Fritter",
+                    "Fried Vegan Chick'n",
+                    "Southern Style Biscuits",
+                    "Sweet Potato Fries",
+                    "Succotash"
                 ],
                 "Your Call Station": [
-                    "Pad Thai Stir Fry"
+                    "Superfoods Bar"
                 ],
                 "World Eats Station": [
-                    "Red Pepper Scallion Chicken",
-                    "Vegan Red Pepper Scallion Chick'n",
-                    "Roasted Zucchini",
-                    "Wedge Cut French Fries",
-                    "Garlic Bread"
+                    "Kielbasa",
+                    "Pierogi",
+                    "Braised Red Cabbage",
+                    "Caramelized Onions",
+                    "Dill Sour Cream"
                 ],
                 "Bakery": [
-                    "Snickers Cookies",
-                    "Apple Crisp"
+                    "Chocolate Chocolate Chip Cookies",
+                    "Coconut Caramel Devil's Food Cake"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -398,32 +398,35 @@
             },
             "Tuesday": {
                 "Main Course": [
-                    "Corn Dogs & Deep Fried Pickles",
-                    "Little Smokies w/BBQ Sauce",
-                    "Potato Skins w/Cheese & Bacon",
-                    "Seasoned Sour Cream",
-                    "Roasted Cauliflower"
+                    "Beef Stroganoff",
+                    "Mushroom Stroganoff",
+                    "Roasted Cod",
+                    "Peas & Carrots"
                 ],
                 "Your Call Station": [
-                    "Pad Thai Stir Fry"
+                    "Superfoods Bar"
                 ],
                 "World Eats Station": [
+                    "Carnitas Burritos",
                     {
-                        "Tostada": [
-                            "Taco Meat",
-                            "Tostada Shell",
-                            "Monterey Jack Cheese",
-                            "Iceberg Lettuce",
-                            "Sour Cream",
-                            "Guacamole",
+                        "Items": [
+                            "Pork Carnitas Meat",
+                            "Flour Tortilla",
+                            "Shredded Cheese",
                             "Pico de Gallo",
-                            "Pickled Red Onions",
-                            "Diced Tomatoes"
+                            "Guacamole",
+                            "Sour Cream",
+                            "Shredded Lettuce",
+                            "Black Beans",
+                            "Picante Salsa",
+                            "Black Olives",
+                            "Sauteed Peppers & Onions"
                         ]
-                    }
+                    },
+                    "Cilantro Lime Rice"
                 ],
                 "Bakery": [
-                    "Ginger Molasses Cookies",
+                    "Oatmeal Butterscotch Cookies",
                     "Rice Krispie Bars"
                 ],
                 "Other Open Stations": [
@@ -438,25 +441,26 @@
             },
             "Wednesday": {
                 "Main Course": [
-                    "Beef Pot Roast",
-                    "Seasoned Cod",
-                    "Garlic Mashed Potatoes",
-                    "Roasted Green Top Carrots"
+                    "Roasted Turkey Breast",
+                    "Roasted Vegan Chick'n",
+                    "Cranberry Sauce",
+                    "Mashed Potatoes",
+                    "Turkey Gravy & Vegan Gravy",
+                    "Green Beans"
                 ],
                 "Your Call Station": [
-                    "Pad Thai Stir Fry"
+                    "Superfoods Bar"
                 ],
                 "World Eats Station": [
-                    "Jerk Chicken with Pineapple Salsa",
-                    "Florentine Stuffed Portabella Mushrooms",
-                    "Jerk Cod",
-                    "Focaccia Bread",
-                    "Applesauce",
-                    "Honey Glazed Carrots"
+                    "Shawarma Chicken",
+                    "Vegan Falafel",
+                    "Toasted Naan Bread",
+                    "Wedge Cut French Fries",
+                    "Tzatziki Sauce"
                 ],
                 "Bakery": [
-                    "Snickers Cookies",
-                    "White Cake w/Frosting"
+                    "Peanut Butter Cookies",
+                    "Double Chocolate Brownies"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -470,66 +474,62 @@
             },
             "Thursday": {
                 "Main Course": [
-                    "Carved Ham w/Pineapple",
-                    "Seasoned Cod",
-                    "Au Gratin Potatoes",
-                    "Vegetarian Quinoa Stuffed Peppers",
-                    "Green Beans"
+                    "Christmas Dinner",
+                    "Prime Rib",
+                    "Carved Ham",
+                    "Cheesy Hashbrowns",
+                    "Roasted Broccolini",
+                    "Roasted Winter Squash"
                 ],
-                "Your Call Station": [
-                    "Pad Thai Stir Fry"
-                ],
+                "Unknown Station": [],
                 "World Eats Station": [
-                    {
-                        "Sesame Chicken Burrito": [
-                            "Sesame Chicken",
-                            "Chow Mein Noodles",
-                            "Brown Rice",
-                            "Flour Tortillas",
-                            "Sweet Chili Sauce",
-                            "Teriyaki Glaze",
-                            "Sriracha Mayonnaise",
-                            "Lettuce",
-                            "Mung Bean Sprout",
-                            "Cilantro",
-                            "Red Onion & Red Bell Pepper",
-                            "Pickled Carrots & Cucumber"
-                        ]
-                    }
+                    "Christmas Dinner",
+                    "Prime Rib",
+                    "Carved Ham",
+                    "Cheesy Hashbrowns",
+                    "Roasted Broccolini",
+                    "Roasted Winter Squash"
                 ],
                 "Bakery": [
-                    "Cranberry Walnut White Chocolate Cookies",
-                    "Rice Krispie Scotcheroos"
+                    "Christmas Cookies",
+                    "Cheesecake Bars",
+                    "Christmas Cupcakes"
                 ],
                 "Other Open Stations": [
-                    "Deli",
-                    "Grill",
-                    "Pasta Bar",
-                    "Pizza Bar (Cheese, Pepperoni, Sausage, & Hawaiian)",
-                    "Soups (Chicken Enchilada, Minestrone & Garden Vegetable)",
-                    "Salad Bar",
-                    "Waffles"
+                    "Lobster Bisque",
+                    "Roasted Red Pepper Gouda",
+                    "Limited Salad Bar",
+                    "Artisan Bread"
                 ]
             },
             "Friday": {
                 "Main Course": [
-                    "Chili Roasted Tilapia w/ Corn Salsa",
-                    "Coconut Basmati Rice",
-                    "Honey Glazed Cornbread",
-                    "Green Beans"
+                    "Sloppy Joes",
+                    "Seasoned Cod",
+                    "Vegan Baked Beans",
+                    "Roasted Zucchini"
                 ],
                 "Your Call Station": [
-                    "Pad Thai Stir Fry"
+                    "Superfoods Bar"
                 ],
                 "World Eats Station": [
-                    "Beef Lasagna",
-                    "Vegetable Lasagna",
-                    "Garlic Toast",
-                    "Green Beans"
+                    "Carnitas Tacos",
+                    {
+                        "Items": [
+                            "Vegan Mushroom Street Tacos",
+                            "Flour Torilla",
+                            "Chuckwagon Corn w/Black Beans",
+                            "Mango Salsa",
+                            "Pico de Gallo",
+                            "Guacamole",
+                            "Shredded Lettuce",
+                            "Sour Cream"
+                        ]
+                    }
                 ],
                 "Bakery": [
-                    "Reese's Pieces Cookies",
-                    "Double Chocolate Brownies"
+                    "Chocolate Peanut Butter M&M Cookies",
+                    "Scotcheroos"
                 ],
                 "Other Open Stations": [
                     "Deli",
@@ -543,24 +543,24 @@
             },
             "Saturday": {
                 "Main Course": [
-                    "Chicken Cordon Bleu",
-                    "Vegetarian Broccoli Rice Casserole",
-                    "Mediterranean Cod",
-                    "Broccoli"
+                    "Hawaiian Chicken",
+                    "Vegan Hawaiian Chick'n",
+                    "Hawaiian Cod",
+                    "Bacon & Cheddar Mashed Potatoes",
+                    "Hawaiian Rolls",
+                    "Steamed Broccoli"
                 ],
                 "Your Call Station": [
                     "Pad Thai Stir Fry"
                 ],
                 "World Eats Station": [
-                    "Hoisin Pork Belly",
-                    "Grilled Bok Choy",
-                    "Sushi Rice",
-                    "Asian Pickled Cucumbers",
-                    "Fried Tofu"
+                    "Bacon Cheeseburger Tator Tot Hotdish",
+                    "Soft Pretzel",
+                    "Steamed Green Beans"
                 ],
                 "Bakery": [
-                    "Caramel Chocolate Chip Cookies",
-                    "Cinnamon Streusal Coffee Cake"
+                    "White Chocolate Chunk Macadamia Nut Cookies",
+                    "Lemon Cake w/Frosting"
                 ],
                 "Other Open Stations": [
                     "Deli",
